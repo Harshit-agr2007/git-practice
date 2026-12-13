@@ -1,1 +1,2 @@
-Hello from main and feature
+Hello from main
+Hello from feature
