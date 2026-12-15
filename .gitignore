@@ -1,0 +1,12 @@
+#Compiled C++ files
+*.exe
+*.out
+
+#temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
+
+#output files
+output.txt
