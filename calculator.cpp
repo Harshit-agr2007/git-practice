@@ -6,7 +6,10 @@ double a,b;
 char op;
 
 cout<<"Enter expression (e.g., 3 + 4): ";
-cin>>a>>op>>b;
+cin>>a>>op;
+if(op != 's' && op != 'c') {
+    cin>>b;
+}
 
 switch(op){
     case '+':
@@ -18,6 +21,9 @@ switch(op){
     case '*':
         cout<<"Result: "<<a*b;
         break;
+    case 's':
+        cout<<"Result: "<<a*a;
+        break;    
     case '/':
         if(b!=0)
             cout<<a/b;
@@ -29,6 +35,7 @@ switch(op){
         break;
     default:
         cout<<"Error: Invalid operator!";
+
 }
  
 return 0;
