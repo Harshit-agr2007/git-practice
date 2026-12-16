@@ -16,7 +16,7 @@ switch(op){
         cout<<a-b;
         break;
     case '*':
-        cout<<a*b;
+        cout<<"Result: "<<a*b;
         break;
     case '/':
         if(b!=0)
