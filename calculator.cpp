@@ -30,6 +30,9 @@ switch(op){
         else
             cout<<"Error: Division by zero!";
         break;
+    case 'c':
+        cout<<"Result: "<<a*a*a;
+        break;
     default:
         cout<<"Error: Invalid operator!";
 
