@@ -7,7 +7,7 @@ char op;
 
 cout<<"Enter expression (e.g., 3 + 4): ";
 cin>>a>>op;
-if(op != 's') {
+if(op != 's' && op != 'c') {
     cin>>b;
 }
 
